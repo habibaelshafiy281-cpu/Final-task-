@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الذكاء الاصطناعي للمطورين</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background-color: #eef2f7;
+      color: #222;
+      line-height: 1.9;
+      margin: 20px;
+      padding: 10px;
+    }
+    h1 { color: #1a2a4a; text-align: center; font-size: 30px; }
+    h2 { color: #1a2a4a; font-size: 22px; }
+    p, li { font-size: 17px; }
+    button {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      margin: 5px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-family: Tahoma;
+      cursor: pointer;
+    }
+    #welcomeMsg {
+      display: none;
+      background: white;
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+    img { border-radius: 10px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #999; padding: 8px; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>الذكاء الاصطناعي للمطورين</h1>
+  <p><strong>الاسم:</strong> حبيبة السيد احمد الشافعي</p>
+  <p><strong>الرقم الجامعي:</strong> 2501747</p>
+
+  <hr>
+  <button onclick="showWelcome()">اضغط هنا للترحيب</button>
+  <button onclick="changeColor()">تغيير لون الخلفية</button>
+  <button onclick="toggleTools()">اظهار / اخفاء الادوات</button>
+  <p id="welcomeMsg">اهلا وسهلا بك في موقعي</p>
+
+  <hr>
+  <h2>المقدمة</h2>
+  <p>يشهد العالم في العصر الحديث تطورا سريعا في مجال التكنولوجيا، وأصبح الذكاء الاصطناعي جزءا أساسيا في حياة المطورين، حيث يساعدهم على كتابة الأكواد بشكل أسرع وأدق.</p>
+
+  <hr>
+  <h2>يعني ايه الذكاء الاصطناعي؟</h2>
+  <p>الذكاء الاصطناعي هو قدرة الأجهزة والبرامج على التفكير والتعلم وحل المشاكل مثل الإنسان، ويستخدم في تحليل البيانات وكتابة الأكواد واكتشاف الأخطاء.</p>
+
+  <hr>
+  <h2>ليه الطرق التقليدية مش كفاية؟</h2>
+  <p>الطرق التقليدية في كتابة الأكواد كانت تأخذ وقتا طويلا، وكان المطور يضطر للبحث كثيرا عن حل الأخطاء، لكن مع الذكاء الاصطناعي أصبح العمل أسرع وأسهل وأدق.</p>
+
+  <hr>
+  <div id="toolsSection">
+    <h2>أبرز الأدوات</h2>
+    <ul>
+      <li><strong>GitHub Copilot:</strong> بيكمل الكود لوحده وبيقترح حلول ذكية</li>
+      <li><strong>ChatGPT:</strong> بيساعد في شرح الأكواد وحل الأخطاء</li>
+      <li><strong>Cursor:</strong> محرر أكواد ذكي بيكمل الكود لوحده</li>
+    </ul>
+  </div>
+
+  <hr>
+  <h2>المراجع</h2>
+  <ul>
+    <li>موقع GitHub الرسمي</li>
+    <li>موقع OpenAI</li>
+    <li>موسوعة ويكيبيديا عن الذكاء الاصطناعي</li>
+  </ul>
+
+  <hr>
+  <h2>الخاتمة</h2>
+  <p>في النهاية، يعد الذكاء الاصطناعي من أهم التطورات التي ساعدت المطورين على توفير الوقت والجهد وزيادة سرعة ودقة العمل.</p>
+
+  <hr>
+  <p>تم عمل هذا الموقع بواسطة حبيبة السيد احمد الشافعي</p>
+
+  <script>
+    function showWelcome() {
+      var msg = document.getElementById("welcomeMsg");
+      msg.style.display = "block";
+      alert("اهلا بك في موقعي");
+    }
+    var colors = ["#eef2f7", "#ffe8e8", "#e8ffe8", "#fff8dc"];
+    var i = 0;
+    function changeColor() {
+      i = (i + 1) % colors.length;
+      document.body.style.backgroundColor = colors[i];
+    }
+    function toggleTools() {
+      var sec = document.getElementById("toolsSection");
+      if (sec.style.display === "none") {
+        sec.style.display = "block";
+      } else {
+        sec.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
